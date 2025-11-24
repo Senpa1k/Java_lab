@@ -25,9 +25,8 @@ public class PrefTrie {
                 }
                 temp = temp.children[id];
             } catch (ArrayIndexOutOfBoundsException e) {
-                // Ignore invalid characters outside a-z range
                 System.out.println("Warning: Insert ignored invalid character '" + word.charAt(i) + "'");
-                return; // Stop inserting this word on invalid char
+                return; 
             }
         }
         temp.last_char = true;
